@@ -36,7 +36,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
                   <span class="dropdown-section">UI Components</span>
                   <a routerLink="/tasks/dynamic-card" (click)="closeDropdown()" class="dropdown-item">Dynamic Card</a>
                   <a routerLink="/tasks/data-grid" (click)="closeDropdown()" class="dropdown-item">Data Grid</a>
-                  <a routerLink="/tasks/modal-gallery" (click)="closeDropdown()" class="dropdown-item">Modal Gallery</a>
+                  <a routerLink="/tasks/modal-gallery" (click)="closeDropdown()" class="dropdown-item">Modal Gallery</a> 
             
                   <span class="dropdown-section">Utilities</span>
                   <a routerLink="/tasks/todo-page" (click)="closeDropdown()" class="dropdown-item">Todo List</a>
